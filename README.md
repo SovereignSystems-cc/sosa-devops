@@ -3,7 +3,7 @@
 **Local-first AI runtime for developers. Completely free.**
 
 [![License: BSL 1.1](https://img.shields.io/badge/license-BSL%201.1-blue)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.0.0-green)](https://github.com/SovereignSystems-cc/sosa-devops/releases/tag/v1.0.0)
+[![Version](https://img.shields.io/badge/version-1.0.1-green)](https://github.com/SovereignSystems-cc/sosa-devops/releases/tag/v1.0.1)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-lightgrey)](#download)
 
 Run open-weight AI models on your own hardware. Filter sensitive data before every query. Keep a tamper-evident audit log of every AI interaction. All on your device.
@@ -28,14 +28,14 @@ Run open-weight AI models on your own hardware. Filter sensitive data before eve
 
 ## Download
 
-**v1.0.0 — Current release**
+**v1.0.1 — Current release** · [What's new](CHANGELOG.md)
 
 | Platform | Format | Download |
 |---|---|---|
-| Windows 10 / 11 (64-bit) | `.exe` installer | [GitHub Release](https://github.com/SovereignSystems-cc/sosa-devops/releases/tag/v1.0.0) |
-| Linux x64 | `.deb` (Ubuntu / Debian) | [GitHub Release](https://github.com/SovereignSystems-cc/sosa-devops/releases/tag/v1.0.0) |
-| Linux x64 | `.rpm` (Fedora / RHEL) | [GitHub Release](https://github.com/SovereignSystems-cc/sosa-devops/releases/tag/v1.0.0) |
-| Linux x64 | `.AppImage` (portable) | [GitHub Release](https://github.com/SovereignSystems-cc/sosa-devops/releases/tag/v1.0.0) |
+| Windows 10 / 11 (64-bit) | `.exe` installer | [GitHub Release](https://github.com/SovereignSystems-cc/sosa-devops/releases/tag/v1.0.1) |
+| Linux x64 | `.deb` (Ubuntu / Debian) | [GitHub Release](https://github.com/SovereignSystems-cc/sosa-devops/releases/tag/v1.0.1) |
+| Linux x64 | `.rpm` (Fedora / RHEL) | [GitHub Release](https://github.com/SovereignSystems-cc/sosa-devops/releases/tag/v1.0.1) |
+| Linux x64 | `.AppImage` (portable) | [GitHub Release](https://github.com/SovereignSystems-cc/sosa-devops/releases/tag/v1.0.1) |
 
 SHA256 checksums are in `SHA256SUMS.txt` attached to each release.
 

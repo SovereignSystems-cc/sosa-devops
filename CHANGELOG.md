@@ -4,6 +4,30 @@ All notable changes to SOSA DevOps are documented here.
 
 ---
 
+## v1.0.1 — 2026-05-26
+
+**Privacy Filter: multilingual PII hardening.**
+
+### Fixed
+
+- **UAE Arabic detection gap** — In a live UAE support-ticket workflow, only `EMAIL` was being detected in a prompt containing six distinct PII items written in Arabic. Root cause: Arabic label grammar in the UAE detector regexes did not match natural Arabic sentence structures. All five affected UAE detectors now handle real-world Arabic phrasing:
+  - Emirates ID: detects `هوية الموظف برقم <ID>` (natural employee ID phrasing)
+  - UAE mobile phone: detects `مقدم الطلب على رقم <number>` (applicant phone phrasing)
+  - UAE office/fixed phone: detects `رقم هاتف المكتب هو <number>` (office phone phrasing)
+  - TRN and TIN: now tolerate the Arabic connector `هو` between label and value
+
+- **Build tooling** — `package.json` scripts and `tauri.conf.json` build commands now invoke Vite and TypeScript via `node` directly, removing dependence on `.cmd` shims that may be absent on some Windows environments.
+
+### Added
+
+- Native-language regression tests for UAE (Arabic), Norway (Norwegian Bokmål/Nynorsk), and Thailand (Thai) country layers — so detector gaps in those languages surface in the test suite before reaching production.
+
+### Notes
+
+- Country layers remain **off by default**. This update improves accuracy when they are enabled; it does not change default behaviour for users who have not opted in.
+
+---
+
 ## v1.0.0 — 2026-05-23
 
 **Initial public release.**
