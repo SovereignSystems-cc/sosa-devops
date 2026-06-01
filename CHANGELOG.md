@@ -4,6 +4,26 @@ All notable changes to SOSA DevOps are documented here.
 
 ---
 
+## v1.1.0 — 2026-06-01
+
+**External providers + regional PII.**
+
+### Added
+
+- **Nine new external chat providers** (12 total) — OpenAI, Mistral AI, Together AI, Cerebras, Google AI Studio, xAI, NVIDIA Build, OpenRouter, Groq.
+
+### Improved
+
+- **Thailand and Singapore regional models upgraded to v1.1.0** — improved national-ID and tax-ID detection.
+- **Norway national ID** — Modulus-11 checksum filter removes format-valid-but-invalid false positives.
+- **UAE TRN** — 15-digit format filter removes alphanumeric and wrong-length false positives.
+
+### Notes
+
+- Country layers remain **off by default**. This update improves accuracy when they are enabled.
+
+---
+
 ## v1.0.1 — 2026-05-26
 
 **Privacy Filter: multilingual PII hardening.**
